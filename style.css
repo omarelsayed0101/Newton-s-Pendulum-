@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #34495e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width: 750px;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.upper_stand {
+    width: 300px;
+    height: 5px;
+    border-radius: 10px;
+    background-color: #bdc3c7;
+    position: absolute;
+    top: 150px;
+}
+.pend {
+    width: 40px;
+    height: 220px;
+    margin-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+.pend_R {
+    width: 40px;
+    height: 220px;
+    margin-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    animation:swing_r 2.25s ease-in-out infinite;
+    animation-direction: reverse;
+    animation-delay: 0s;
+    animation-fill-mode: both;
+    transform-origin: top;
+}
+.pend_L {
+    width: 40px;
+    height: 220px;
+    margin-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    animation:swing_l 2.25s ease-in-out infinite;    
+    animation-direction: reverse;
+    animation-delay: 1.25s;
+    animation-fill-mode: both;
+    transform-origin: top;
+}
+.string {
+    width: 2px;
+    height: 150px;
+    background-color: #bdc3c7;
+}
+.ball {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+
+@keyframes swing_r{
+    0%{
+        transform: rotate(0deg) 
+    }
+    50%{
+        transform: rotate(-45deg);
+    }
+    80%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+@keyframes swing_l{
+    0%{
+        transform: rotate(0deg) 
+    }
+    50%{
+        transform: rotate(45deg);
+    }
+    80%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+
